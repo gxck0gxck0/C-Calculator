@@ -1,6 +1,7 @@
 #include <stdio.h>
 
 /* First GITHUB project thing. */
+/*You are welcome!*/
 /* Calculator in C! */
 
 void DisplayCalc();
